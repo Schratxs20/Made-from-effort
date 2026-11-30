@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[November 30, 2026 · Gym Design
+
+The Layout Decides Who Feels Welcome
+
+A room can have perfect clearances and still quietly push people away. Where someone has to walk, and who they have to walk past to get there, shapes whether a gym actually gets used — not just whether it technically works.](https://www.madefromeffort.com/journal/the-layout-decides-who-feels-welcome)
 [November 26, 2026 · Mindset
 
 The Session Doesn't Wait for the Feeling

@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "5d7fad8f9cce0ea3ec0344a971990c12642dfbc9edbe90467c6edf5845504d7b",
+      "content_sha256": "bdbdd7aa94b369dcbc9870d68983d2d8c62f534a5d67c978b53a925141a12bfd",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/the-layout-decides-who-feels-welcome",
+      "source": "journal/the-layout-decides-who-feels-welcome.html",
+      "markdown": "/ai-pages/journal/the-layout-decides-who-feels-welcome.md",
+      "title": "The Layout Decides Who Feels Welcome — Made From Effort",
+      "content_sha256": "df3f09715fa1573c23ed8892c7102fdcf841419a8a2c62c5aab61d2d8002670a",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
