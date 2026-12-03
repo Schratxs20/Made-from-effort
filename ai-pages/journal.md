@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 3, 2026 · Mindset
+
+The View From Inside the Work Beats the Offer From Outside It
+
+An easy exit always looks smartest to the person who isn't actually in the work. The person closest to it sees something the offer can't account for — and that view, not the safer-looking deal, is usually the one worth trusting.](https://www.madefromeffort.com/journal/the-view-from-inside-the-work-beats-the-offer-from-outside-it)
 [November 30, 2026 · Gym Design
 
 The Layout Decides Who Feels Welcome
