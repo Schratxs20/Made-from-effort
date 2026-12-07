@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 7, 2026 · Gym Design
+
+Decide What Can Wait Before You Decide What Can't
+
+Not every gym decision has to be made before construction starts. Some genuinely do. The planning mistake isn't picking the wrong equipment — it's never sorting which category a decision belongs to until it's too late to matter.](https://www.madefromeffort.com/journal/decide-what-can-wait-before-you-decide-what-can-t)
 [December 3, 2026 · Mindset
 
 The View From Inside the Work Beats the Offer From Outside It

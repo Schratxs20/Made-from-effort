@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "d43d241481c495d3800671cd4ba8740e5e526375dbe125cc00b9fd53bea58c2d",
+      "content_sha256": "a0bb83063f1f8d0fd3acabdfb4b3251786736b0a54427768feaf270914a685cd",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/decide-what-can-wait-before-you-decide-what-can-t",
+      "source": "journal/decide-what-can-wait-before-you-decide-what-can-t.html",
+      "markdown": "/ai-pages/journal/decide-what-can-wait-before-you-decide-what-can-t.md",
+      "title": "Decide What Can Wait Before You Decide What Can't — Made From Effort",
+      "content_sha256": "f88eb4ddde152f5c7e64bd44175db59c566373fff6d05d258ee0ea375cb9341f",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
