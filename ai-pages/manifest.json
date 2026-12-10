@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "a0bb83063f1f8d0fd3acabdfb4b3251786736b0a54427768feaf270914a685cd",
+      "content_sha256": "a5b6243aa175c77ddfcacbaf690ea391f982eb0dcf3edb27fdb2042395d723e5",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/half-hearted-effort-is-usually-a-belief-problem-not-a-motivation-problem",
+      "source": "journal/half-hearted-effort-is-usually-a-belief-problem-not-a-motivation-problem.html",
+      "markdown": "/ai-pages/journal/half-hearted-effort-is-usually-a-belief-problem-not-a-motivation-problem.md",
+      "title": "Half-Hearted Effort Is Usually a Belief Problem, Not a Motivation Problem — Made From Effort",
+      "content_sha256": "40ce7f61d0e57fe4ffb455fce1422afbba620db83614226e3980b364dec92f8e",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"

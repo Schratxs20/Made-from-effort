@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 10, 2026 · Mindset
+
+Half-Hearted Effort Is Usually a Belief Problem, Not a Motivation Problem
+
+Someone who keeps one foot out the door isn't necessarily lacking motivation. Often they still quietly believe an easier alternative would get them there too — and that belief is what's actually capping their effort.](https://www.madefromeffort.com/journal/half-hearted-effort-is-usually-a-belief-problem-not-a-motivation-problem)
 [December 7, 2026 · Gym Design
 
 Decide What Can Wait Before You Decide What Can't
