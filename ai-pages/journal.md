@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 13, 2026 · Consistency
+
+Your Progress Is a Verb, Not a Trophy
+
+Fitness isn't something you build once and then own. It's strengthened or weakened every single day by actions too small to notice individually — and the compounding of those small actions is the entire game.](https://www.madefromeffort.com/journal/your-progress-is-a-verb-not-a-trophy)
 [December 10, 2026 · Mindset
 
 Half-Hearted Effort Is Usually a Belief Problem, Not a Motivation Problem

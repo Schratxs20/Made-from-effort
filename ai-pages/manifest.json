@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "a5b6243aa175c77ddfcacbaf690ea391f982eb0dcf3edb27fdb2042395d723e5",
+      "content_sha256": "a769ace465ca2bdec1245d2537076e36d0103e6f4aad218d45b07a57d647684b",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/your-progress-is-a-verb-not-a-trophy",
+      "source": "journal/your-progress-is-a-verb-not-a-trophy.html",
+      "markdown": "/ai-pages/journal/your-progress-is-a-verb-not-a-trophy.md",
+      "title": "Your Progress Is a Verb, Not a Trophy — Made From Effort",
+      "content_sha256": "5ec30a0313d5ca9985e65e2f7ca211083d5a8a409c06fc4c9ac62e35d067a227",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
