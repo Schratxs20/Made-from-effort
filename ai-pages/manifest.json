@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "a769ace465ca2bdec1245d2537076e36d0103e6f4aad218d45b07a57d647684b",
+      "content_sha256": "f54456ed8f95f6d68526baa35c925a9a53ffceb33993f63595c5b1f968476978",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/the-room-doesn-t-get-one-member-it-gets-a-rotation",
+      "source": "journal/the-room-doesn-t-get-one-member-it-gets-a-rotation.html",
+      "markdown": "/ai-pages/journal/the-room-doesn-t-get-one-member-it-gets-a-rotation.md",
+      "title": "The Room Doesn't Get One Member. It Gets a Rotation. — Made From Effort",
+      "content_sha256": "978d662600933998912511359b73aca762d2b5bc89544367cb39118cf658b421",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"

@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 14, 2026 · Gym Design
+
+The Room Doesn't Get One Member. It Gets a Rotation.
+
+Most fitness spaces get designed around a single imagined user — the fit 30-something who trains hard at 6 AM. But the room that actually gets used serves a dawn lifter, a lunchtime walker, and a retiree stretching before a tee time, often within the same four hours. Design for the cast, not the portrait.](https://www.madefromeffort.com/journal/the-room-doesn-t-get-one-member-it-gets-a-rotation)
 [December 13, 2026 · Consistency
 
 Your Progress Is a Verb, Not a Trophy
