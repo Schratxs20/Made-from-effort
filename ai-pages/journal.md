@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 16, 2026 · Gym Design
+
+Nobody Knows What a Gym Should Cost Until They See Something Next to It
+
+Almost no one starts a gym project knowing what it should cost. So they grab the nearest comparison they can find — and it's usually the wrong one. How you present the options decides what people end up choosing, and how they feel about the number afterward.](https://www.madefromeffort.com/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it)
 [December 14, 2026 · Gym Design
 
 The Room Doesn't Get One Member. It Gets a Rotation.

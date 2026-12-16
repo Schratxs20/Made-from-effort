@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "f54456ed8f95f6d68526baa35c925a9a53ffceb33993f63595c5b1f968476978",
+      "content_sha256": "501fbea098628bac642554c2da395042bd328267abe3f1176a9fa06bd86eb68d",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it",
+      "source": "journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it.html",
+      "markdown": "/ai-pages/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it.md",
+      "title": "Nobody Knows What a Gym Should Cost Until They See Something Next to It — Made From Effort",
+      "content_sha256": "653d7d4fcf15784c12d9b2b351c83e46a0b89926cfaebe814280811607ccf6e1",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
