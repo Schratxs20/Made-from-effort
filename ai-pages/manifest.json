@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "501fbea098628bac642554c2da395042bd328267abe3f1176a9fa06bd86eb68d",
+      "content_sha256": "e0274d6a0e48161cb2409d2ea7085217b4e671cfd0f1eede2d58b1fd99d54267",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/progress-doesn-t-break-inside-the-plan-it-breaks-between-the-pieces",
+      "source": "journal/progress-doesn-t-break-inside-the-plan-it-breaks-between-the-pieces.html",
+      "markdown": "/ai-pages/journal/progress-doesn-t-break-inside-the-plan-it-breaks-between-the-pieces.md",
+      "title": "Progress Doesn't Break Inside the Plan. It Breaks Between the Pieces. — Made From Effort",
+      "content_sha256": "ecd2d300ea7548e352f807f0b1bc4216e772d861dbcdc88adbad4bad3098201b",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"

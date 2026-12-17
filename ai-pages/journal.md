@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 17, 2026 · Mindset
+
+Progress Doesn't Break Inside the Plan. It Breaks Between the Pieces.
+
+Your training can be solid, your nutrition can be solid, your sleep can be fine — and you can still stall. Most setbacks don't come from one part failing. They come from one part changing while the others never got the memo.](https://www.madefromeffort.com/journal/progress-doesn-t-break-inside-the-plan-it-breaks-between-the-pieces)
 [December 16, 2026 · Gym Design
 
 Nobody Knows What a Gym Should Cost Until They See Something Next to It
