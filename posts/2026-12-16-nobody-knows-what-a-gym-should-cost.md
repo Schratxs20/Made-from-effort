@@ -1,6 +1,7 @@
 ---
 title: Nobody Knows What a Gym Should Cost Until They See Something Next to It
 date: 2026-12-16
+updated: 2026-12-19
 excerpt: Almost no one starts a gym project knowing what it should cost. So they grab the nearest comparison they can find — and it's usually the wrong one. How you present the options decides what people end up choosing, and how they feel about the number afterward.
 issue: "060"
 cta_text: Start a Project
@@ -8,7 +9,9 @@ tags: Gym Budgeting, Residential Gym Design, Project Planning, Design Philosophy
 category: Gym Design
 ---
 
-Hand someone a single number for a private gym and watch what happens. They don't evaluate it — they can't. There's no internal reference for what a 600-square-foot training room with commercial equipment, real flooring, and proper lighting is supposed to cost. So they reach for whatever comparison is closest: a garage setup they saw online, a few years of a gym membership, a friend who "did theirs for way less." None of those are the same project. All of them make an honest number look wrong.
+What should a 600-square-foot home gym cost? I’d ask what you want to put in it and what you already own. If you’re keeping your rack and dumbbells, why include a new set in the budget?
+
+To see how much one choice can change the total, [try the home gym estimator](https://www.madefromeffort.com/estimator). Keep the room and finishes the same and change only the equipment. The prices are examples. For a full project, [here’s what the budget includes](https://www.madefromeffort.com/residential-gym-design#home-gym-budget).
 
 ## 01 / A Number Without Context Gets Compared to Something Worse
 

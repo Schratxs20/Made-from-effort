@@ -212,14 +212,16 @@ The completed environment is reviewed, styled, explained, and handed over ready 
 
 Investment + Scope
 
-## Custom Because *the Space Is.*
+## What’s in the *gym budget?*
 
-Every project is quoted individually. The final investment depends on the room, equipment, materials, recovery features, access, and the amount of coordination required.
+I’d start with what you already own. If you have a bench and dumbbells you like, let’s plan around them. Then we can price out what you still need, from the flooring to the equipment.
 
 Typical Project Budget
 **$50K–$500K+**
 
-This directional range covers equipment, finishes, design coordination, and installation according to the agreed scope. Structural construction and general contracting are priced separately by the appropriate project partners.
+This range includes equipment, finishes, installation and design coordination. Your contractor prices construction separately.
+
+The estimator uses sample prices for equipment, finishes and installation. I’ll walk you through the design fee when we talk about your room.
 
 [Use the Project Estimator](https://www.madefromeffort.com/estimator)
 

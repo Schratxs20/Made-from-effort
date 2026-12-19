@@ -6,9 +6,11 @@ Journal
 
 # Nobody Knows What a Gym Should Cost Until They See Something Next to It
 
-By [Scott Schratwieser](https://www.madefromeffort.com/about) · Published December 16, 2026
+By [Scott Schratwieser](https://www.madefromeffort.com/about) · Published December 16, 2026 · Updated December 19, 2026
 
-Hand someone a single number for a private gym and watch what happens. They don't evaluate it — they can't. There's no internal reference for what a 600-square-foot training room with commercial equipment, real flooring, and proper lighting is supposed to cost. So they reach for whatever comparison is closest: a garage setup they saw online, a few years of a gym membership, a friend who "did theirs for way less." None of those are the same project. All of them make an honest number look wrong.
+What should a 600-square-foot home gym cost? I’d ask what you want to put in it and what you already own. If you’re keeping your rack and dumbbells, why include a new set in the budget?
+
+To see how much one choice can change the total, [try the home gym estimator](https://www.madefromeffort.com/estimator). Keep the room and finishes the same and change only the equipment. The prices are examples. For a full project, [here’s what the budget includes](https://www.madefromeffort.com/residential-gym-design#home-gym-budget).
 
 ## 01 / A Number Without Context Gets Compared to Something Worse
 
