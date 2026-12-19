@@ -8,6 +8,14 @@ Residential Gym Investment Estimator
 
 # What Would Your *Gym* Actually Cost?
 
-Answer seven questions about your home gym. Get a directional range for equipment, finishes, and installation. This tool is for residential spaces; yacht, commercial, and hospitality projects need an individual scope.
+Answer seven questions about your home gym, then enter your name and email to see a sample breakdown.
 
-This is a directional estimate based on typical builds — your real number depends on your specific room, goals, and what's already there. Covers equipment, finishes, and installation. The tool does not calculate a separate design fee; confirm design scope and fees with Scott. Any construction or build-out work is priced separately with your contractor. Typical equipment lead time at this tier: 8–16 weeks; install adds 1–3 weeks.
+## What’s included?
+
+A [full home gym project](https://www.madefromeffort.com/residential-gym-design#home-gym-budget) typically runs **$50,000 to $500,000 or more**. That covers equipment, finishes, installation and design coordination. Your contractor prices construction separately.
+
+Say your gym is 600 square feet. I’d compare two equipment options in that same room. Leave the flooring, paint and lights alone so you can see exactly what the equipment adds.
+
+This tool uses **sample prices**. It leaves out design fees and construction.
+
+If you already own equipment, tell me what you’d like to keep. For a yacht, hotel or commercial gym, [tell me about the project](https://www.madefromeffort.com/contact) so I can price it separately.

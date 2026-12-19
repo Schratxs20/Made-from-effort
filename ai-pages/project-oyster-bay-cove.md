@@ -8,7 +8,7 @@ Completed garage gym · Long Island
 
 # Oyster Bay Cove *Home Gym*
 
-A residential garage gym in Oyster Bay Cove, New York, with dedicated cardio and strength equipment, organized free weights, and an open training area.
+This Oyster Bay Cove garage has a treadmill, a rack and free weights. There’s still room to pull out a bench or lay down a mat.
 
 LocationOyster Bay Cove, NY
 
@@ -16,25 +16,25 @@ Project typeGarage gym
 
 TrainingCardio + strength
 
-Layout in a garage setting
+Planning a garage gym
 
-## Make the most of the usable floor.
+## Where should the rack go?
 
-The photographs show the gym within an existing garage, where the overhead door system, windows, and mixed-use room conditions are part of the real setting. Cardio equipment and a strength rack sit alongside open floor area, while the rubber training surface defines the primary workout zone.
+I’d open the garage door first. Look at where it stops and how far the tracks run into the room. Measure the space under the door and the tracks before you pick a rack.
 
-Views also show dumbbell and medicine-ball storage, a plyometric box, and the relationship between the training surface and the garage’s surrounding concrete floor. This is a completed home-gym example, not a luxury estate rendering.
+Now picture yourself loading the bar. Can you get a plate on each end without squeezing past a wall or the treadmill?
 
-Explore [home gym planning and equipment layout](https://www.madefromeffort.com/residential-gym-design) or [tell us about your space](https://www.madefromeffort.com/contact?project=residence&source=oyster-bay-cove-project).
+In the first photo below, you can see where the rubber flooring ends. When you step back for a lunge, you want both feet on the rubber. That’s why I’d work out where you’ll train before ordering the flooring.
 
-## What a garage adds to the brief
+[What else to check before you buy equipment for your garage](https://www.madefromeffort.com/journal/a-garage-gym-never-stops-being-a-garage)
 
-A garage gym needs a plan for the overhead door, the transition from rubber flooring to concrete, and the path between cardio and strength stations. In these photographs, the treadmill, rack, free weights, and open area share one working room. A similar project should confirm clearances and storage before equipment is ordered.
+See how I approach [home gym planning and equipment layout](https://www.madefromeffort.com/residential-gym-design) or [tell me about your space](https://www.madefromeffort.com/contact?project=residence&source=oyster-bay-cove-project).
 
 ## Oyster Bay Cove gym photos
 
 ![Wide view of the Oyster Bay Cove garage gym, showing treadmill, rack, and open workout surface](https://www.madefromeffort.com/oyster-bay-cove-hero-wide.jpg)
 
-Overall view of the garage training area.
+The open garage door sits above the training area. The edge of the rubber floor runs alongside the treadmill.
 
 ![Oyster Bay Cove gym equipment and training floor](https://www.madefromeffort.com/oyster-bay-cove-01.jpg)
 
@@ -56,9 +56,11 @@ Strength equipment in the garage setting.
 
 Treadmill alongside the dedicated rubber training zone.
 
-A room, garage, or estate wing
+Planning your gym
 
-## Start with how you train.
+## What else needs to stay in your garage?
+
+Tell me what equipment you already own and what you need to leave room for.
 
 [Start a conversation](https://www.madefromeffort.com/contact?project=residence&source=oyster-bay-cove-project)[Explore residential design](https://www.madefromeffort.com/residential-gym-design)
 

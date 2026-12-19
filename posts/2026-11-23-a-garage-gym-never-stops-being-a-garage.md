@@ -1,6 +1,7 @@
 ---
 title: A Garage Gym Never Stops Being a Garage
 date: 2026-11-23
+updated: 2026-12-19
 excerpt: Most garage gym plans treat the room like it's been handed over entirely. It hasn't. The door still has to open, the cars might still need to fit, and the boundary between "gym" and "garage" has to be designed on purpose, not discovered by accident.
 issue: "052"
 cta_text: Start a Project
@@ -8,7 +9,9 @@ tags: Garage Gyms, Residential Gym Design, Flooring, Space Planning
 category: Gym Design
 ---
 
-A dedicated room gets to fully become a gym. A garage almost never does — it keeps its original job even after the equipment moves in. The overhead door still needs clearance to operate. The concrete floor is still the concrete floor. Whatever the garage was doing before training showed up, some version of that is probably still happening at the edges. Plan the gym like the room has been fully handed over, and the first time the door needs to open with the rack in the way, the plan meets reality.
+Before you order a rack, open your garage door. You may have plenty of room for the rack when the door is closed. What happens when it’s open?
+
+Take a look at the [finished garage gym in Oyster Bay Cove](https://www.madefromeffort.com/project-oyster-bay-cove). In the first photo in the gallery, look up at the door tracks. Then look down at where the rubber floor ends. Those are two things I’d want to see before drawing up your layout.
 
 ## 01 / Mixed Use Isn't a Compromise — It's the Actual Brief
 

@@ -35,7 +35,7 @@ section{padding:110px 7vw}.section-kicker{font-size:9px;letter-spacing:3px;text-
 .fit{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw}.fit-list{border-top:1px solid var(--rule)}.fit-row{padding:22px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:28px 1fr;gap:15px;font-size:14px;line-height:1.6}.fit-row span{color:var(--blue)}
 .projects{background:var(--ink);color:var(--white)}.projects .section-kicker{color:#77a4d4}.projects .section-title em{color:#77a4d4}.projects-intro{max-width:760px;color:#c8c6c0;font-size:14px;line-height:1.8;margin-top:22px}.project-group{margin-top:58px}.project-group-title{font:300 30px 'Cormorant',serif;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.18)}.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}.project{display:flex;flex-direction:column;background:#22221f;border:1px solid rgba(255,255,255,.12);min-width:0}.project-media{position:relative;background:#10100f;overflow:hidden;aspect-ratio:4/3}.project-media>img{width:100%;height:100%;object-fit:contain}.project-copy{padding:20px 21px 22px}.project-copy span{font-size:9px;letter-spacing:1.6px;text-transform:uppercase;color:#c5c2ba}.project-copy h3{font:300 29px 'Cormorant',serif;margin:7px 0}.project-copy p{font-size:12px;line-height:1.7;color:#d6d3cc}.project-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:14px}.project-thumbs img{width:100%;height:70px;object-fit:cover;background:#111}.project-note{font-size:10px!important;color:#aaa79f!important;margin-top:10px}.project-locations{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.project-locations span{border:1px solid rgba(255,255,255,.2);padding:8px 12px;color:#d6d3cc;font-size:10px;letter-spacing:1px}
 .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--rule)}.step{padding:32px 28px 34px 0;border-bottom:1px solid var(--rule)}.step:nth-child(3n+2),.step:nth-child(3n+3){padding-left:28px;border-left:1px solid var(--rule)}.step-num{font-size:9px;color:var(--blue);letter-spacing:2px}.step h3{font-family:'Cormorant',serif;font-size:24px;font-weight:400;margin:18px 0 8px}.step p{font-size:13px;color:var(--light);line-height:1.7}
-.investment{background:var(--off);display:grid;grid-template-columns:1fr 1fr;gap:9vw}.investment-card{background:var(--ink);color:var(--white);padding:50px}.investment-card span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#a8a49b}.investment-card strong{display:block;font-family:'Cormorant',serif;font-size:50px;font-weight:300;margin:14px 0}.investment-card p{font-size:13px;line-height:1.8;color:#bcb8b0}
+.investment{scroll-margin-top:82px;background:var(--off);display:grid;grid-template-columns:1fr 1fr;gap:9vw}.investment-card{background:var(--ink);color:var(--white);padding:50px}.investment-card span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#a8a49b}.investment-card strong{display:block;font-family:'Cormorant',serif;font-size:50px;font-weight:300;margin:14px 0}.investment-card p{font-size:14px;line-height:1.7;color:#d9d6ce}.investment-card p+p{margin-top:14px}
 .faq-wrap{display:grid;grid-template-columns:.65fr 1.35fr;gap:9vw}.faq{border-top:1px solid var(--rule)}details{border-bottom:1px solid var(--rule);padding:22px 0}summary{cursor:pointer;list-style:none;font-family:'Cormorant',serif;font-size:23px;padding-right:30px;position:relative}summary:after{content:'+';position:absolute;right:0;color:var(--blue)}details[open] summary:after{content:'–'}details p{font-size:13px;line-height:1.8;color:var(--light);padding:14px 40px 0 0}
 .cta{background:var(--blue);color:white;text-align:center}.cta .section-kicker{color:#d9e7f4}.cta .section-title{max-width:900px;margin:0 auto 32px}.cta p{max-width:650px;margin:0 auto 34px;line-height:1.8;color:#e6eef7}.cta .btn{border-color:white;color:white}.cta .btn:hover{background:white;color:var(--blue)}
 footer{padding:36px 5vw;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center}.foot-brand{font-family:'Cormorant',serif;font-size:20px;text-transform:uppercase}.foot-brand span{display:block;font-family:'Outfit',sans-serif;font-size:7px;letter-spacing:1.8px;color:var(--light);margin-top:3px}.foot-copy{font-size:9px;letter-spacing:1px;color:var(--light)}
@@ -161,16 +161,17 @@ footer{padding:36px 5vw;border-top:1px solid var(--rule);display:flex;justify-co
   </div>
 </section>
 
-<section class="investment">
+<section class="investment" id="home-gym-budget">
   <div>
     <div class="section-kicker">Investment + Scope</div>
-    <h2 class="section-title">Custom Because<br><em>the Space Is.</em></h2>
-    <p class="body-copy" style="margin-top:28px">Every project is quoted individually. The final investment depends on the room, equipment, materials, recovery features, access, and the amount of coordination required.</p>
+    <h2 class="section-title">What’s in the<br><em>gym budget?</em></h2>
+    <p class="body-copy" style="margin-top:28px">I’d start with what you already own. If you have a bench and dumbbells you like, let’s plan around them. Then we can price out what you still need, from the flooring to the equipment.</p>
   </div>
   <div class="investment-card">
     <span>Typical Project Budget</span>
     <strong>$50K–$500K+</strong>
-    <p>This directional range covers equipment, finishes, design coordination, and installation according to the agreed scope. Structural construction and general contracting are priced separately by the appropriate project partners.</p>
+    <p>This range includes equipment, finishes, installation and design coordination. Your contractor prices construction separately.</p>
+    <p>The estimator uses sample prices for equipment, finishes and installation. I’ll walk you through the design fee when we talk about your room.</p>
     <a class="btn" style="margin-top:28px;border-color:white" href="/estimator">Use the Project Estimator</a>
   </div>
 </section>
