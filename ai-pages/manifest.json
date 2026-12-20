@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "e0274d6a0e48161cb2409d2ea7085217b4e671cfd0f1eede2d58b1fd99d54267",
+      "content_sha256": "4ec8c6b75a680b9b1b6f19ade84b8458ed1f1fb7d2aa83a211c60f3b1ed3c2c3",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/the-nerves-are-on-the-schedule",
+      "source": "journal/the-nerves-are-on-the-schedule.html",
+      "markdown": "/ai-pages/journal/the-nerves-are-on-the-schedule.md",
+      "title": "The Nerves Are on the Schedule — Made From Effort",
+      "content_sha256": "a6a72cfc1446e0f042d8b2c71587aa6f98af89ad15a3aaaec8f1b9f773d6f5d3",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"

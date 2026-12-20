@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 20, 2026 · Mindset
+
+The Nerves Are on the Schedule
+
+Most people treat fear and discomfort in training as a sign that something's wrong. It usually isn't. The feeling that makes you back off is often completely predictable — and a feeling you saw coming loses most of its power to stop you.](https://www.madefromeffort.com/journal/the-nerves-are-on-the-schedule)
 [December 17, 2026 · Mindset
 
 Progress Doesn't Break Inside the Plan. It Breaks Between the Pieces.
