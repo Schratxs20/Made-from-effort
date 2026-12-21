@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 21, 2026 · Gym Design
+
+Every Square Foot Should Have to Earn Its Spot
+
+The floor plan says what a gym was supposed to be. A few months of real use shows what it actually is. The best rooms get re-read honestly — and the space that isn't working gets handed to the space that is.](https://www.madefromeffort.com/journal/every-square-foot-should-have-to-earn-its-spot)
 [December 20, 2026 · Mindset
 
 The Nerves Are on the Schedule

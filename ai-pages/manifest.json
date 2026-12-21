@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "4ec8c6b75a680b9b1b6f19ade84b8458ed1f1fb7d2aa83a211c60f3b1ed3c2c3",
+      "content_sha256": "c711bd554df886a9a4c4f2ad32df0024e2731f2e2fc8017f3d35518d12dd9671",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/every-square-foot-should-have-to-earn-its-spot",
+      "source": "journal/every-square-foot-should-have-to-earn-its-spot.html",
+      "markdown": "/ai-pages/journal/every-square-foot-should-have-to-earn-its-spot.md",
+      "title": "Every Square Foot Should Have to Earn Its Spot — Made From Effort",
+      "content_sha256": "f2ab6b5f541865874ed67a38a50716b22349d95ee136cfd5a0ce645e035b600d",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
