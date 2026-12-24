@@ -6,6 +6,11 @@ On Training & Consistency
 
 # The Journal
 
+[December 24, 2026 · Mindset
+
+Boredom Isn't a Reason to Quit. It's Telling You Something.
+
+Getting bored with your training feels like a sign it's time to stop or start over. Usually it's neither. Boredom is information about what your training is missing — and the restless energy underneath it is exactly what you need to fix it.](https://www.madefromeffort.com/journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something)
 [December 21, 2026 · Gym Design
 
 Every Square Foot Should Have to Earn Its Spot

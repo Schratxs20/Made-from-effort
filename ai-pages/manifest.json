@@ -225,7 +225,17 @@
       "source": "journal/index.html",
       "markdown": "/ai-pages/journal.md",
       "title": "Journal — Made From Effort",
-      "content_sha256": "c711bd554df886a9a4c4f2ad32df0024e2731f2e2fc8017f3d35518d12dd9671",
+      "content_sha256": "0201908465e06f05f398d4f040858befa0250b53d179ed6a49a6a3619250d342",
+      "title_test": "awaiting_eligible_baseline",
+      "crawler_review": "weekly_by_canonical_url",
+      "facts": "https://www.madefromeffort.com/llm-info"
+    },
+    {
+      "url": "https://www.madefromeffort.com/journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something",
+      "source": "journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something.html",
+      "markdown": "/ai-pages/journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something.md",
+      "title": "Boredom Isn't a Reason to Quit. It's Telling You Something. — Made From Effort",
+      "content_sha256": "5d8c728e08a48051ec5fde412a4955c50f638662d482330c22c43a349d29d566",
       "title_test": "awaiting_eligible_baseline",
       "crawler_review": "weekly_by_canonical_url",
       "facts": "https://www.madefromeffort.com/llm-info"
