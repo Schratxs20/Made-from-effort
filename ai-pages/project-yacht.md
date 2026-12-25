@@ -131,6 +131,8 @@ The Fix
 
 Paragon Studio’s proprietary equipment-storage solutions, including the drawer inserts and equipment fitment, keep the training collection organized within the furniture. The equipment can be brought out for training and returned to concealed storage afterward.
 
+[How do you fit a gym on a yacht and still use the deck for guests?](https://www.madefromeffort.com/journal/can-you-put-a-real-gym-on-a-yacht-without-it-taking-over-the-deck)
+
 03
 
 The Problem

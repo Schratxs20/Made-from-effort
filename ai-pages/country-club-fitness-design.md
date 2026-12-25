@@ -28,6 +28,8 @@ Member expectations have moved beyond a room of cardio machines and a rack of du
 
 Performance Edge is entering this market selectively. We bring a practitioner’s understanding of training, flow, equipment, and behavior, paired with proven design coordination from private residential and marine projects.
 
+[How do you plan a gym for members who use it differently throughout the day?](https://www.madefromeffort.com/journal/the-room-doesn-t-get-one-member-it-gets-a-rotation)
+
 A Strategic First Step
 
 ## Modernize with a Plan, *Not a Shopping List.*

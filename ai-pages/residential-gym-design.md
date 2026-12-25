@@ -156,7 +156,7 @@ A personal training space with a strong visual identity, rack-based lifting, con
 
 ### Additional Long Island residential work
 
-Performance Edge has also completed garage and room gym projects in Lloyd Neck and Laurel Hollow, NY.
+Performance Edge has also completed garage and room gym projects in Lloyd Neck and Laurel Hollow, NY. [See what to check before you put a rack in your garage.](https://www.madefromeffort.com/journal/a-garage-gym-never-stops-being-a-garage)
 
 Lloyd Neck, NYLaurel Hollow, NY
 
@@ -216,6 +216,8 @@ Investment + Scope
 
 I’d start with what you already own. If you have a bench and dumbbells you like, let’s plan around them. Then we can price out what you still need, from the flooring to the equipment.
 
+[How to compare two equipment budgets for the same room](https://www.madefromeffort.com/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it)
+
 Typical Project Budget
 **$50K–$500K+**
 
@@ -239,7 +241,7 @@ Performance Edge leads the gym design, equipment specification, procurement coor
 
 Can you work with our existing architect or designer?
 
-Yes. Collaboration is central to the service. The goal is to give the wider project team a performance specialist who can make the wellness space work technically while preserving the design language of the home.
+Yes. Collaboration is central to the service. The goal is to give the wider project team a performance specialist who can make the wellness space work technically while preserving the design language of the home. [When should a gym specialist join the team?](https://www.madefromeffort.com/journal/when-to-bring-a-gym-specialist-into-a-residential-project)
 
 Do you work outside New York?
 

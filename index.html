@@ -161,6 +161,22 @@ h1 em { font-style: italic; color: var(--ink-mid); }
 .spec-l { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-faint); }
 .spec-v { font-size: 13px; color: var(--ink-mid); font-weight: 400; }
 
+/* Journal */
+#home-journal { padding: 60px clamp(24px, 5vw, 80px) 72px; background: var(--off); }
+#home-journal .sec-header { align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 30px; }
+#home-journal .sec-header a { font-size: 14px; color: var(--blue); text-underline-offset: 4px; }
+.journal-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7vw; }
+.journal-columns h3 { color: var(--ink-mid); font-size: 11px; font-weight: 500; letter-spacing: 1.8px; text-transform: uppercase; margin-bottom: 6px; }
+.journal-columns ul { list-style: none; }
+.journal-columns li + li { border-top: 1px solid var(--rule); }
+.journal-columns a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.5; }
+.journal-columns a::after { content: "→"; color: var(--blue); }
+.journal-columns a:is(:hover, :focus-visible) { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) {
+  #home-journal { padding-block: 42px; }
+  .journal-columns { grid-template-columns: 1fr; gap: 24px; }
+}
+
 /* PORTFOLIO */
 #portfolio { padding: 100px 48px; background: var(--white); }
 .sec-header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--rule); padding-bottom: 24px; margin-bottom: 36px; }
@@ -638,6 +654,33 @@ footer{padding:32px 24px;flex-direction:column;text-align:center}
     <div class="pc reveal d2"><div class="pc-bg"><img src="IMG_6819.jpeg" alt="San Francisco Residence"></div><div class="pc-overlay"></div><div class="pc-info"><span class="pc-status s-prog">In Progress</span><div class="pc-name">San Francisco Residence</div><div class="pc-loc">Private Home Gym · Bay Area, CA</div></div></div>
     <a href="/project-sands-point" class="pc reveal d3"><div class="pc-bg"><img src="sands-point-cardio-wide.jpg" alt="Sands Point home gym cardio lineup, with the SkiErg at the left"></div><div class="pc-overlay"></div><div class="pc-info"><span class="pc-status s-done">Updated Over Time</span><div class="pc-name">Sands Point Residence</div><div class="pc-loc">Private Gym · Long Island, NY</div></div><span class="pc-view-btn">View Project</span></a>
     <a href="/project-glen-cove" class="pc reveal d3"><div class="pc-bg"><img src="glen-cove-render-2.jpg" alt="Glen Cove Residence gym design rendering"></div><div class="pc-overlay"></div><div class="pc-info"><span class="pc-status s-prog">Design Study</span><div class="pc-name">Glen Cove Residence</div><div class="pc-loc">Private Residence · Glen Cove, NY</div></div><span class="pc-view-btn">Explore Project</span></a>
+  </div>
+</section>
+
+<section id="home-journal" aria-labelledby="journal-heading">
+  <div class="sec-header">
+    <h2 class="sec-title" id="journal-heading">From the <em>Journal</em></h2>
+    <a href="/journal/">All articles</a>
+  </div>
+  <div class="journal-columns">
+    <div>
+      <h3>Planning a gym</h3>
+      <ul>
+        <li><a href="/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it">What changes the cost of a home gym?</a></li>
+        <li><a href="/journal/a-garage-gym-never-stops-being-a-garage">Will the rack fit when the garage door is open?</a></li>
+        <li><a href="/journal/can-you-put-a-real-gym-on-a-yacht-without-it-taking-over-the-deck">Where do you store gym equipment on a yacht?</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Latest articles</h3>
+      <ul>
+        <!-- journal-latest:start -->
+        <li><a href="/journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something">Boredom Isn&#x27;t a Reason to Quit. It&#x27;s Telling You Something.</a></li>
+        <li><a href="/journal/every-square-foot-should-have-to-earn-its-spot">Every Square Foot Should Have to Earn Its Spot</a></li>
+        <li><a href="/journal/the-nerves-are-on-the-schedule">The Nerves Are on the Schedule</a></li>
+        <!-- journal-latest:end -->
+      </ul>
+    </div>
   </div>
 </section>
 
