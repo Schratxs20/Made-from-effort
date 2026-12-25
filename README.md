@@ -29,6 +29,13 @@ scripts/build_journal.py        <- the build script
 journal/                        <- generated output (created automatically, don't hand-edit)
 ```
 
+The homepage has a short list of recent Journal articles. Edit the three
+planning links in index.html by hand. The Journal build replaces only the list
+between the journal-latest comments, using the first three published posts in
+feed order. Keep unpublished material in posts/banked/. Only dated, due posts
+directly in posts/ with no status or status: published are eligible to render.
+A status change does not delete previously deployed files.
+
 ## Writing a new post
 1. Copy `posts/2026-07-08-plan-you-follow.md` as a template.
 2. Name the new file `YYYY-MM-DD-your-slug.md`.

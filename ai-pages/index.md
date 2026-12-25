@@ -133,6 +133,22 @@ Private Residence · Glen Cove, NY
 
 Explore Project](https://www.madefromeffort.com/project-glen-cove)
 
+## From the *Journal*
+
+[All articles](https://www.madefromeffort.com/journal/)
+
+### Planning a gym
+
+- [What changes the cost of a home gym?](https://www.madefromeffort.com/journal/nobody-knows-what-a-gym-should-cost-until-they-see-something-next-to-it)
+- [Will the rack fit when the garage door is open?](https://www.madefromeffort.com/journal/a-garage-gym-never-stops-being-a-garage)
+- [Where do you store gym equipment on a yacht?](https://www.madefromeffort.com/journal/can-you-put-a-real-gym-on-a-yacht-without-it-taking-over-the-deck)
+
+### Latest articles
+
+- [Boredom Isn't a Reason to Quit. It's Telling You Something.](https://www.madefromeffort.com/journal/boredom-isn-t-a-reason-to-quit-it-s-telling-you-something)
+- [Every Square Foot Should Have to Earn Its Spot](https://www.madefromeffort.com/journal/every-square-foot-should-have-to-earn-its-spot)
+- [The Nerves Are on the Schedule](https://www.madefromeffort.com/journal/the-nerves-are-on-the-schedule)
+
 ## Why performance-led gym design matters
 
 Our Difference

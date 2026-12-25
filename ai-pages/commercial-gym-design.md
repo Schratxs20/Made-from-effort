@@ -28,6 +28,8 @@ Layouts often begin with how much equipment can fit. That misses the real system
 
 Scott brings fifteen years of coaching and nearly a decade inside Equinox to the design process. That is not a substitute for a completed commercial portfolio, and we will not present it as one. It is the operational perspective behind the select commercial projects Performance Edge is now accepting.
 
+[What can you learn from the parts of your gym no one uses?](https://www.madefromeffort.com/journal/every-square-foot-should-have-to-earn-its-spot)
+
 What We Design
 
 ## The Facility as *One Operating System.*

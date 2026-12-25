@@ -36,19 +36,19 @@ ASSETS_DIR = "assets"
 # Static (non-journal) pages to include in sitemap.xml. Keep each lastmod tied
 # to the page's content update, not the date the Journal happens to be rebuilt.
 STATIC_PAGES = [
-    ("", "2026-10-30", 1.0),  # homepage
+    ("", "2026-12-25", 1.0),  # homepage
     ("about.html", "2026-10-29", 0.7),
     ("privacy.html", "2026-10-07", 0.5),
     ("llm-info.html", "2026-10-28", 0.5),
     ("training.html", "2026-10-29", 0.8),
-    ("residential-gym-design.html", "2026-12-19", 0.9),
+    ("residential-gym-design.html", "2026-12-25", 0.9),
     ("yacht-gym-design.html", "2026-10-29", 0.9),
-    ("commercial-gym-design.html", "2026-09-24", 0.8),
+    ("commercial-gym-design.html", "2026-12-25", 0.8),
     ("hospitality-gym-design.html", "2026-10-29", 0.8),
-    ("country-club-fitness-design.html", "2026-09-24", 0.8),
+    ("country-club-fitness-design.html", "2026-12-25", 0.8),
     ("country-club-fitness-audit.html", "2026-09-24", 0.8),
     ("contact.html", "2026-09-24", 0.7),
-    ("estimator.html", "2026-12-19", 0.7),
+    ("estimator.html", "2026-12-25", 0.7),
     ("project-jericho.html", "2026-10-20", 0.6),
     ("project-glen-cove.html", "2026-10-20", 0.7),
     ("project-sands-point.html", "2026-10-20", 0.7),
@@ -57,7 +57,7 @@ STATIC_PAGES = [
     ("project-dix-hills.html", "2026-10-20", 0.7),
     ("referral-partners.html", "2026-10-20", 0.6),
     ("project-jupiter-island.html", "2026-10-20", 0.6),
-    ("project-yacht.html", "2026-10-29", 0.6),
+    ("project-yacht.html", "2026-12-25", 0.6),
 ]
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -670,6 +670,28 @@ def render_rss(posts):
 """
 
 
+def published_as_of(posts, today):
+    # A dated draft is still a draft. Only top-level publication sources reach this step.
+    return [post for post in posts
+            if post.get("status", "published").lower() == "published"
+            and datetime.strptime(post["date"], "%Y-%m-%d").date() <= today]
+
+
+def render_homepage(source, posts):
+    """Update only the marked list using the same newest-first posts as the feed."""
+    start = "<!-- journal-latest:start -->"
+    end = "<!-- journal-latest:end -->"
+    if source.count(start) != 1 or source.count(end) != 1 or source.index(start) > source.index(end):
+        raise ValueError("Missing or ambiguous homepage Journal markers")
+    before = source.split(start)[0]
+    after = source.split(end)[1]
+    links = [
+        f'        <li><a href="/journal/{html.escape(post["slug"])}">{html.escape(post["title"])}</a></li>'
+        for post in posts[:3]
+    ]
+    return before + start + "\n" + "\n".join(links) + "\n        " + end + after
+
+
 def render_sitemap(posts):
     """Full sitemap: static pages + journal index + every post, with lastmod.
     Static-page dates are maintained with STATIC_PAGES; article dates use the
@@ -681,6 +703,9 @@ def render_sitemap(posts):
         # sitemap should list the final, indexable URL instead of a redirect.
         canonical_path = path.removesuffix(".html")
         loc = f"{SITE_URL}/{canonical_path}"
+        if not path and posts:
+            # The homepage list changes on publication, not on every rebuild.
+            lastmod = max(lastmod, posts[0]["date"])
         entries.append((loc, lastmod, "monthly", priority))
 
     latest_post_update = max(
@@ -724,24 +749,26 @@ def main():
     posts = [parse_post(p) for p in paths]
     posts.sort(key=lambda p: p["date"], reverse=True)
     today = datetime.now(timezone.utc).date()
-    published_posts = [
-        p for p in posts
-        if datetime.strptime(p["date"], "%Y-%m-%d").date() <= today
-    ]
+    published_posts = published_as_of(posts, today)
+    homepage_path = os.path.join(REPO_ROOT, "index.html")
+    with open(homepage_path, encoding="utf-8") as f:
+        homepage = render_homepage(f.read(), published_posts)
+    with open(homepage_path, "w", encoding="utf-8") as f:
+        f.write(homepage)
 
     out_dir = os.path.join(REPO_ROOT, OUTPUT_DIR)
     os.makedirs(out_dir, exist_ok=True)
     assets_dir = os.path.join(out_dir, "assets")
     os.makedirs(assets_dir, exist_ok=True)
 
-    for p in posts:
+    for p in published_posts:
         if p["stats"]:
             stat_filename = f"{p['slug']}-stats.png"
             render_stat_bar_image(p["stats"], os.path.join(assets_dir, stat_filename))
             p["stat_image_url"] = f"{SITE_URL}/{OUTPUT_DIR}/assets/{stat_filename}"
             print(f"Built {os.path.join(assets_dir, stat_filename)}")
 
-    for p in posts:
+    for p in published_posts:
         link = f"{SITE_URL}/{OUTPUT_DIR}/{p['slug']}"
 
         page_html = render_post_page(p, published_posts)
